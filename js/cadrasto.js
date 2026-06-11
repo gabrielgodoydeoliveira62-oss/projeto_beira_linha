@@ -67,7 +67,7 @@ const Comida = (nome, descriçao, imagem, link) => ({
 })
 
 function ListaSemFiltro() {
-    lista_de_comidas.innerHTML59 = "";
+    lista_de_comidas.innerHTML= "";
     //Comando de repetiçao
     for (let i = 0; i < comidas.length; i++) {
 
